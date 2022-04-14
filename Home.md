@@ -10,6 +10,7 @@ No solo por acá si no también en mi blog personal. [Apartado de Henry en mi po
 * Aprendemos en esta sección sobre el control de versiones
 * Revisamos como crear una cuenta en la nube para guardar nuestro repositorio
 * Se aprenden también comandos básicos de la consola para crear o borrar archivos.
+[Ver Git](https://github.com/lucianokatze/Prep-Course/wiki/Git-y-Git-Hub)
 ### JavaScript 1
 ### JavaScript 2
 ### JavaScript 3
