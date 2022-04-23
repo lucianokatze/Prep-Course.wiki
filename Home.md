@@ -8,8 +8,6 @@ En el sidebar podes ver la lista de paginas que tiene esta Wiki y mis redes pers
 
 A fin de ver cuales son mis estudios complementarios detrás de este homework puse a disposición en mi [blog personal](https://ckdyd.net/category/portfolio/henry/) bajo la sub categoría [Henry](https://ckdyd.net/category/portfolio/henry/)
 
-![Luciano Logo](https://ckdyd.net/wp-content/uploads/2019/11/logo.png)
-
 ## Lista de aprendizaje
 
 ### Git y Git Hub
